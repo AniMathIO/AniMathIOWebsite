@@ -20,7 +20,7 @@ import {
   Mic,
 } from 'lucide-react'
 
-export const VERSION = '2.3.1'
+export const VERSION = '2.4.0'
 export const REPO = 'https://github.com/AniMathIO/AniMathIO'
 export const RELEASES = `${REPO}/releases`
 export const DOCS = 'https://docs.animathio.com'
@@ -168,7 +168,7 @@ export const pillars: Feature[] = [
   {
     icon: Blocks,
     title: 'Plugins in a sandbox',
-    body: 'Text, LaTeX, graphs, effects and importers are WebAssembly components with typed WIT interfaces and hard resource limits. The core stays small.',
+    body: 'Text, LaTeX, graphs, effects and importers are WebAssembly components with typed WIT interfaces and hard resource limits. Raster-source plugins can also render pixel frames for clips.',
   },
   {
     icon: Sigma,
