@@ -225,8 +225,8 @@ const Control = () => (
           <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Script it, or hand it to an agent</h2>
           <p className="mt-4 text-lg text-fg-2">
             Every mutation is a serializable, invertible command, so the editor, the command line and MCP clients all
-            edit the project the same way, with undo included. Render frames, export MP4 or WebM and run the automation steps
-            headlessly.
+            edit the project the same way, with undo included. Import PNG sequences, render frames, export MP4 or WebM
+            and run the automation steps headlessly.
           </p>
           <a
             href={DOCS_V2.replace('getting-started', 'mcp')}
