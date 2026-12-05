@@ -20,7 +20,7 @@ import {
   Mic,
 } from 'lucide-react'
 
-export const VERSION = '2.4.0'
+export const VERSION = '2.5.0'
 export const REPO = 'https://github.com/AniMathIO/AniMathIO'
 export const RELEASES = `${REPO}/releases`
 export const DOCS = 'https://docs.animathio.com'
@@ -156,7 +156,8 @@ export const plugins: PluginInfo[] = [
   { id: 'org.animathio.effects-basic', summary: 'Eight clip effects' },
   { id: 'org.animathio.audio-basic', summary: 'EQ, compressor, gate, denoise' },
   { id: 'org.animathio.animations', summary: 'In, out and emphasis presets' },
-  { id: 'org.animathio.import-manim', summary: 'Manim scene importer' },
+  { id: 'org.animathio.import-manim', summary: 'Manim scene importer, including 3D scenes' },
+  { id: 'org.animathio.math-3d', summary: '3D surfaces, axes and an orbit camera' },
 ]
 
 export const pillars: Feature[] = [
@@ -168,7 +169,7 @@ export const pillars: Feature[] = [
   {
     icon: Blocks,
     title: 'Plugins in a sandbox',
-    body: 'Text, LaTeX, graphs, effects and importers are WebAssembly components with typed WIT interfaces and hard resource limits. Raster-source plugins can also render pixel frames for clips.',
+    body: 'Text, LaTeX, graphs, effects and importers are WebAssembly components with typed WIT interfaces and hard resource limits. Raster-source plugins render pixel frames, including 3D surfaces and glTF models.',
   },
   {
     icon: Sigma,
