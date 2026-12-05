@@ -56,6 +56,48 @@
     "poster": "img/shapes-stroke-fill.webp"
   },
   {
+    "slug": "3d-radial-wave",
+    "title": "3D radial wave",
+    "kinds": [
+      "3d"
+    ],
+    "plugin": "org.animathio.math-3d",
+    "docs": "https://docs.animathio.com/docs/plugins",
+    "summary": "A parametric surface z = 0.6 sin(r - t) rides a wave over u, v and t on 3D axes while the orbit camera circles the scene.",
+    "seconds": 5.0,
+    "mp4": "videos/3d-radial-wave.mp4",
+    "webm": "videos/3d-radial-wave.webm",
+    "poster": "img/3d-radial-wave.webp"
+  },
+  {
+    "slug": "3d-sphere-torus",
+    "title": "3D solids and vectors",
+    "kinds": [
+      "3d"
+    ],
+    "plugin": "org.animathio.math-3d",
+    "docs": "https://docs.animathio.com/docs/plugins",
+    "summary": "A sphere inside a torus ring with two vectors growing from the origin, filmed by the keyframeable orbit camera.",
+    "seconds": 5.0,
+    "mp4": "videos/3d-sphere-torus.mp4",
+    "webm": "videos/3d-sphere-torus.webm",
+    "poster": "img/3d-sphere-torus.webp"
+  },
+  {
+    "slug": "3d-manim-import",
+    "title": "3D Manim import",
+    "kinds": [
+      "3d"
+    ],
+    "plugin": "org.animathio.import-manim",
+    "docs": "https://docs.animathio.com/docs/cli",
+    "summary": "A Manim Community ThreeDScene with axes and a saddle surface converts to one editable project, ambient rotation included.",
+    "seconds": 6.0,
+    "mp4": "videos/3d-manim-import.mp4",
+    "webm": "videos/3d-manim-import.webm",
+    "poster": "img/3d-manim-import.webp"
+  },
+  {
     "slug": "text-styling",
     "title": "Text styling",
     "kinds": [

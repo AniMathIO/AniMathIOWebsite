@@ -5,6 +5,7 @@ import clips from '../data/feature-gallery.json'
 const filters = [
   ['all', 'All'],
   ['math', 'Math'],
+  ['3d', '3D'],
   ['text', 'Text'],
   ['effects', 'Effects'],
   ['animations', 'Animations'],
