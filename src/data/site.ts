@@ -20,7 +20,7 @@ import {
   Mic,
 } from 'lucide-react'
 
-export const VERSION = '2.5.2'
+export const VERSION = '2.6.0'
 export const REPO = 'https://github.com/AniMathIO/AniMathIO'
 export const RELEASES = `${REPO}/releases`
 export const DOCS = 'https://docs.animathio.com'
@@ -157,7 +157,7 @@ export const plugins: PluginInfo[] = [
   { id: 'org.animathio.audio-basic', summary: 'EQ, compressor, gate, denoise' },
   { id: 'org.animathio.animations', summary: 'In, out and emphasis presets' },
   { id: 'org.animathio.import-manim', summary: 'Manim scene importer, including 3D scenes' },
-  { id: 'org.animathio.math-3d', summary: '3D surfaces, axes and an orbit camera' },
+  { id: 'org.animathio.math-3d', summary: '3D surfaces, axes and an orbit camera; several objects share depth in one clip' },
 ]
 
 export const pillars: Feature[] = [
