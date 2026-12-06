@@ -77,7 +77,7 @@
     ],
     "plugin": "org.animathio.math-3d",
     "docs": "https://docs.animathio.com/docs/plugins",
-    "summary": "A sphere inside a torus ring with two vectors growing from the origin, filmed by the keyframeable orbit camera.",
+    "summary": "A sphere beside a torus ring with two vectors growing from the origin, filmed by the keyframeable orbit camera.",
     "seconds": 5.0,
     "mp4": "videos/3d-sphere-torus.mp4",
     "webm": "videos/3d-sphere-torus.webm",
