@@ -20,7 +20,7 @@ import {
   Mic,
 } from 'lucide-react'
 
-export const VERSION = '2.11.0'
+export const VERSION = '2.12.0'
 export const REPO = 'https://github.com/AniMathIO/AniMathIO'
 export const RELEASES = `${REPO}/releases`
 export const DOCS = 'https://docs.animathio.com'
